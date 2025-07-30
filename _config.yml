@@ -1,0 +1,54 @@
+# Site settings
+title: "leask.org.uk"
+short_title: "leask"
+description: "James is a time served software engineer that is dedicated to solving real-world problems using software."
+url: "https://leask.org.uk"
+baseurl: ""
+
+# Author information
+author:
+  name: "James Leask"
+  job_title: "Software Engineer"
+  company: "Oracle"
+  linkedin: "https://www.linkedin.com/in/jamesleask/"
+  twitter: "j_leask"
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+# Collections
+collections:
+  posts:
+    output: true
+    permalink: /:collection/:title/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/ 

@@ -1,6 +1,6 @@
 {
-  "name": "leask.org.uk",
-  "short_name": "Leask",
+  "name": "{{site.title}}",
+  "short_name": "{{site.short_title}}",
   "icons": [
     {
       "src": "/assets/favicon/android-chrome-192x192.png",
