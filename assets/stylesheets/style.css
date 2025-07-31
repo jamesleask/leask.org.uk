@@ -46,11 +46,17 @@
     .branding {
         font-size: 3em;
     }
+    .full-width {
+        padding-left: 10px;
+    }
 }
 
 @media(max-width:767px) {
     .branding {
         font-size: 2em;
+    }
+    .full-width {
+        padding-left: 1px;
     };
 }
 
@@ -185,4 +191,45 @@ main p {
 
 .post-content a:hover {
     text-decoration: none;
+}
+
+/* Navigation styles */
+.main-navigation {
+    padding-bottom: .5em;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.nav-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 2em;
+}
+
+.nav-menu li {
+    margin: 0;
+}
+
+.nav-link {
+    color: #001920;
+    text-decoration: none;
+    font-weight: 400;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: #666;
+    text-decoration: underline;
+}
+
+@media(max-width:767px) {
+    .nav-menu {
+        gap: 1em;
+        flex-direction: column;
+    }
+    
+    .nav-link {
+        font-size: 1em;
+    }
 }
