@@ -115,4 +115,4 @@ categories: [general]
 
 ## License
 
-This project is open source and available under the [MIT License](LICENSE). 
+This project is Copyright (c) 2024-2025 James Leask.
