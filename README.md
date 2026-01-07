@@ -115,4 +115,4 @@ categories: [general]
 
 ## License
 
-This project is Copyright (c) 2024-2025 James Leask.
+This project is Copyright (c) 2024-2026 James Leask.
